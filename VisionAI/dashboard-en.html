@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision AI | Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        body { background-attachment: scroll; }
+    </style>
+</head>
+<body>
+    <div class="blob blob-1"></div>
+
+    <!-- Header -->
+    <header class="scrolled">
+        <div class="container navbar">
+            <a href="index-en.html" class="logo"><i class="fa-solid fa-brain"></i> Vision AI</a>
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <a href="dashboard.html" style="color: #fff; text-decoration: none;"><i class="fa-solid fa-globe"></i> العربية</a>
+                <span style="color: var(--accent-color); font-weight: bold;"><i class="fa-solid fa-user-circle"></i> Welcome, Admin</span>
+                <a href="index-en.html" class="btn" style="background: rgba(255,0,0,0.2); color: #ff4d4d; border: 1px solid #ff4d4d; padding: 8px 15px;">
+                    <i class="fa-solid fa-sign-out-alt"></i> Logout
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container dashboard-grid">
+        <!-- Sidebar -->
+        <aside class="sidebar glass-panel">
+            <ul class="sidebar-links">
+                <li><a href="#" class="active"><i class="fa-solid fa-chart-pie"></i> Overview</a></li>
+                <li><a href="#"><i class="fa-solid fa-database"></i> Data & Analytics</a></li>
+                <li><a href="#"><i class="fa-solid fa-users"></i> Manage Users</a></li>
+                <li><a href="#"><i class="fa-solid fa-file-invoice"></i> Reports</a></li>
+                <li><a href="#"><i class="fa-solid fa-gear"></i> Settings</a></li>
+            </ul>
+        </aside>
+
+        <!-- Dashboard Content -->
+        <main class="dashboard-content">
+            <div style="margin-bottom: 30px;">
+                <h1 style="color: var(--accent-color);">Data and Statistics</h1>
+                <p style="color: var(--text-muted);">An overview of your AI models performance.</p>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+                <div class="stat-card glass-panel">
+                    <i class="fa-solid fa-microchip"></i>
+                    <p>Daily Processing Ops</p>
+                    <h2>124,500</h2>
+                    <span style="color: #4CAF50;"><i class="fa-solid fa-arrow-trend-up"></i> +12% vs Yesterday</span>
+                </div>
+                <div class="stat-card glass-panel">
+                    <i class="fa-solid fa-bullseye"></i>
+                    <p>Prediction Accuracy</p>
+                    <h2>98.7%</h2>
+                    <span style="color: #4CAF50;"><i class="fa-solid fa-arrow-trend-up"></i> Excellent</span>
+                </div>
+                <div class="stat-card glass-panel">
+                    <i class="fa-solid fa-server"></i>
+                    <p>Server Status</p>
+                    <h2>Stable</h2>
+                    <span style="color: #4CAF50;"><i class="fa-solid fa-circle-check"></i> 100% Uptime</span>
+                </div>
+            </div>
+
+            <!-- Fake Chart/Table Area -->
+            <div class="glass-panel" style="margin-bottom: 30px;">
+                <h3 style="margin-bottom: 20px;"><i class="fa-solid fa-table"></i> Recent Operations</h3>
+                <table style="width: 100%; border-collapse: collapse;">
+                    <thead>
+                        <tr style="border-bottom: 1px solid var(--glass-border);">
+                            <th style="padding: 10px;">Op ID</th>
+                            <th style="padding: 10px;">Type</th>
+                            <th style="padding: 10px;">Date</th>
+                            <th style="padding: 10px;">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td style="padding: 10px;">#10245</td>
+                            <td style="padding: 10px;">Sales Data Analysis</td>
+                            <td style="padding: 10px;">02 May 2026</td>
+                            <td style="padding: 10px; color: #4CAF50;">Completed</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td style="padding: 10px;">#10246</td>
+                            <td style="padding: 10px;">Model Training (ML)</td>
+                            <td style="padding: 10px;">02 May 2026</td>
+                            <td style="padding: 10px; color: #ffeb3b;">Processing</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td style="padding: 10px;">#10247</td>
+                            <td style="padding: 10px;">Security Scan (Cybersec)</td>
+                            <td style="padding: 10px;">01 May 2026</td>
+                            <td style="padding: 10px; color: #4CAF50;">Completed</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

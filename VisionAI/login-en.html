@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision AI | Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .login-container {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            position: relative;
+        }
+        .login-box {
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+        }
+        .login-logo {
+            font-size: 2.5rem;
+            color: #fff;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div class="blob blob-1" style="width: 500px; height: 500px; top: -10%; left: -10%;"></div>
+    <div class="blob blob-2" style="width: 500px; height: 500px; bottom: -10%; right: -10%;"></div>
+
+    <!-- Minimal Header -->
+    <header>
+        <div class="container navbar">
+            <a href="index-en.html" class="logo"><i class="fa-solid fa-brain"></i> Vision AI</a>
+            <ul class="nav-links">
+                <li><a href="index-en.html">Back to Home</a></li>
+                <li><a href="login.html"><i class="fa-solid fa-globe"></i> العربية</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="login-container">
+        <div class="login-box glass-panel">
+            <div class="login-logo">
+                <i class="fa-solid fa-user-lock" style="color: var(--primary-color);"></i>
+            </div>
+            <h2 style="margin-bottom: 30px;">Login to Your Account</h2>
+            
+            <form action="dashboard-en.html" method="GET">
+                <div class="form-group" style="text-align: left;">
+                    <label>Email Address</label>
+                    <input type="email" required placeholder="admin@visionai.com">
+                </div>
+                <div class="form-group" style="text-align: left;">
+                    <label>Password</label>
+                    <input type="password" required placeholder="••••••••">
+                </div>
+                <div style="display: flex; justify-content: space-between; margin-bottom: 20px; font-size: 0.9rem;">
+                    <label style="cursor: pointer;"><input type="checkbox"> Remember Me</label>
+                    <a href="#" style="color: var(--accent-color);">Forgot Password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 12px;">Login</button>
+            </form>
+            
+            <p style="margin-top: 20px; color: var(--text-muted); font-size: 0.9rem;">
+                Don't have an account? <a href="#" style="color: #fff; text-decoration: underline;">Sign Up</a>
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
